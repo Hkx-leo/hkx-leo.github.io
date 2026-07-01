@@ -1,0 +1,22 @@
+baseURL = 'https://hkx-leo.github.io/'
+locale = 'en-us'
+title = "Leo's Learning Log"
+theme = 'PaperMod'
+
+[params]
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = true
+
+  # Search
+  # homeInfoParams for homepage
+
+[markup.highlight]
+  noClasses = false
+
+[markup.goldmark.renderer]
+  unsafe = true  # allow HTML in markdown
